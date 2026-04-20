@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jember Dream - Portal Informasi &amp; Wisata Jember</title>
+
+    <!-- SEO & Meta Tags -->
+    <meta name="description"
+        content="Jember Dream adalah portal informasi terpercaya mengenai potensi daerah, panduan wisata, pendidikan, dan berita terkini di Kabupaten Jember. Temukan destinasi hits seperti Pantai Papuma, Teluk Love, serta perkembangan ekonomi UMKM.">
+    <meta name="keywords"
+        content="Jember, Wisata Jember, wisata alam jember, Pantai Papuma, Berita Jember, Ekonomi Jember, Pendidikan Jember, Jember Dream">
+    <meta name="author" content="Jember Beyond Dreams">
+    <meta name="robots" content="index, follow">
+
+    <!-- AEO & GEO -->
+    <meta name="revisit-after" content="3 days">
+    <meta name="language" content="Indonesian">
+    <meta name="geo.region" content="ID-JI">
+    <meta name="geo.placename" content="Jember">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jemberdream.com/">
+    <meta property="og:title" content="Jember Dream - Portal Informasi &amp; Wisata Jember">
+    <meta property="og:description"
+        content="Portal informasi terpercaya Kabupaten Jember. Temukan destinasi wisata unggulan, tips traveling, serta update berita lokal.">
+    <meta property="og:image" content="https://jemberdream.com/images/jember-hero.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jemberdream.com/">
+    <meta property="twitter:title" content="Jember Dream - Portal Informasi &amp; Wisata Jember">
+    <meta property="twitter:description"
+        content="Portal informasi terpercaya Kabupaten Jember. Temukan destinasi wisata unggulan, tips traveling, serta update berita lokal.">
+    <meta property="twitter:image" content="https://jemberdream.com/images/jember-hero.webp">
+
+    <link rel="canonical" href="https://jemberdream.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+    <link rel="preload" as="image" href="images/papuma1.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ============================================================
+           INDEX PAGE – JADOO-STYLE JEMBER DESIGN
+           Olive #78852B | Dark Brown #3E2428 | Cream #ECE4D3
+        ============================================================ */
+        :root {
+            --c-olive:  #78852B;
+            --c-brown:  #3E2428;
+            --c-cream:  #ECE4D3;
+            --c-olive-light: rgba(120,133,43,0.10);
+            --c-brown-light: rgba(62,36,40,0.08);
+            --secondary-color: #78852B;
+            --jember-primary:  #78852B;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        body { background: #fff; font-family: 'Poppins', sans-serif; color: #1f2937; overflow-x: hidden; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Montserrat', sans-serif; }
+
+        /* ── NAVBAR ──────────────────────────────────────────── */
+        .navbar {
+            background: #fff !important;
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            padding: 1rem 0;
+            box-shadow: none !important;
+        }
+        .brand-icon  { color: var(--c-olive); font-size: 2rem; }
+        .brand-title { color: var(--c-brown); font-size: 1.1rem; }
+        .brand-subtitle { color: #9ca3af; font-size: 0.62rem; letter-spacing: 2px; }
+
+        .nav-link {
+            color: #374151 !important;
+            font-weight: 500;
+            font-size: 0.88rem;
+            padding: 0.5rem 0.9rem !important;
+            transition: color 0.25s;
+        }
+        .nav-link:hover,
+        .nav-link.active { color: var(--c-olive) !important; font-weight: 600; }
+
+        /* pill CTA in nav */
+        .nav-cta-pill {
+            background: var(--c-olive);
+            color: #fff !important;
+            border-radius: 50px;
+            padding: 0.45rem 1.4rem !important;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: background 0.25s, transform 0.2s;
+        }
+        .nav-cta-pill:hover { background: #5c6620; transform: translateY(-1px); color: #fff !important; }
+
+        .dropdown-item:hover { background: var(--c-olive-light) !important; color: var(--c-olive) !important; }
+
+        .navbar-collapse { background: #fff !important; }
+
+        /* ── HERO SECTION ────────────────────────────────────── */
+        .hero-section {
+            background: var(--c-cream);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 76px;
+            position: relative;
+            overflow: hidden;
+        }
+        /* right-side cream blob */
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            top: 0; right: 0;
+            width: 52%;
+            height: 100%;
+            background: #e8dfc9;
+            border-radius: 0 0 0 60% / 0 0 0 40%;
+            z-index: 0;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 1;
+            padding: 3rem 0;
+        }
+
+        /* LEFT text */
+        .hero-label {
+            display: inline-block;
+            color: var(--c-olive);
+            font-weight: 700;
+            font-size: 0.72rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-heading {
+            font-size: 3.8rem;
+            font-weight: 900;
+            color: var(--c-brown);
+            line-height: 1.12;
+            margin-bottom: 1.6rem;
+        }
+        .hero-heading .accent-word {
+            position: relative;
+            display: inline-block;
+            color: var(--c-olive);
+        }
+        .hero-heading .accent-word::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 5px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 8'%3E%3Cpath d='M2,4 Q25,1 50,5 Q75,9 100,4 Q125,1 150,5 Q175,9 198,4' stroke='%2378852B' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+            background-size: 100px 5px;
+        }
+
+        .hero-desc {
+            color: #6b7280;
+            font-size: 0.97rem;
+            line-height: 1.8;
+            max-width: 460px;
+            margin-bottom: 2.2rem;
+        }
+
+        .hero-btn-row { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
+
+        .btn-hero-main {
+            background: var(--c-olive);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 0.85rem 2.2rem;
+            font-weight: 700;
+            font-size: 0.88rem;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+            box-shadow: 0 6px 20px rgba(120,133,43,0.35);
+            display: inline-block;
+        }
+        .btn-hero-main:hover {
+            background: #5c6620;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(120,133,43,0.5);
+            color: #fff;
+        }
+
+        .hero-secondary-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            color: var(--c-brown);
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            transition: color 0.25s;
+        }
+        .hero-secondary-link:hover { color: var(--c-olive); }
+        .play-circle {
+            width: 42px; height: 42px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--c-olive);
+            font-size: 0.85rem;
+            box-shadow: 0 3px 12px rgba(62,36,40,0.14);
+            transition: all 0.25s;
+            flex-shrink: 0;
+        }
+        .hero-secondary-link:hover .play-circle { background: var(--c-olive); color: #fff; }
+
+        /* stats strip */
+        .hero-stats-strip {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-top: 2.8rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid rgba(62,36,40,0.13);
+        }
+        .hs-num {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--c-brown);
+            display: block;
+            line-height: 1;
+        }
+        .hs-lbl { font-size: 0.72rem; color: #9ca3af; margin-top: 0.2rem; display: block; }
+        .hs-divider { width: 1px; height: 36px; background: rgba(62,36,40,0.15); flex-shrink: 0; }
+
+        /* RIGHT image */
+        .hero-img-col {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-img-frame {
+            position: relative;
+            width: 100%;
+            max-width: 520px;
+        }
+        .hero-photo {
+            width: 100%;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 1rem 1rem 50% 50% / 1rem 1rem 30% 30%;
+            box-shadow: 0 24px 60px rgba(62,36,40,0.2);
+            display: block;
+        }
+        /* floating info badge on image */
+        .hero-badge-card {
+            position: absolute;
+            bottom: 2.5rem;
+            left: -2.5rem;
+            background: #fff;
+            border-radius: 14px;
+            padding: 0.9rem 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: 0 6px 24px rgba(62,36,40,0.12);
+            z-index: 3;
+        }
+        .badge-dot {
+            width: 36px; height: 36px;
+            background: var(--c-olive-light);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--c-olive);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        /* deco dots */
+        .hero-dots {
+            position: absolute;
+            top: 8%; right: -18px;
+            width: 80px; height: 80px;
+            background-image: radial-gradient(circle, var(--c-olive) 1.5px, transparent 1.5px);
+            background-size: 11px 11px;
+            opacity: 0.3;
+        }
+
+        /* ── SERVICES SECTION ─────────────────────────────── */
+        .services-section {
+            background: #fff;
+            padding: 5.5rem 0;
+            position: relative;
+        }
+        .services-section::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 3px;
+            background: linear-gradient(90deg, var(--c-olive), var(--c-brown), var(--c-olive));
+        }
+        .svc-category-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--c-olive);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .svc-section-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--c-brown);
+            margin-bottom: 3rem;
+        }
+        .svc-card {
+            text-align: center;
+            padding: 2rem 1.2rem;
+        }
+        .svc-icon-box {
+            width: 68px; height: 68px;
+            border-radius: 50%;
+            margin: 0 auto 1.2rem;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.7rem;
+            transition: all 0.3s;
+        }
+        .svc-icon-box.olive { background: var(--c-olive-light); color: var(--c-olive); }
+        .svc-icon-box.brown { background: var(--c-brown-light); color: var(--c-brown); }
+        .svc-card:hover .svc-icon-box.olive { background: var(--c-olive); color: #fff; transform: scale(1.1); }
+        .svc-card:hover .svc-icon-box.brown { background: var(--c-brown); color: #fff; transform: scale(1.1); }
+        .svc-name {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--c-brown);
+            margin-bottom: 0.6rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .svc-text {
+            font-size: 0.83rem;
+            color: #9ca3af;
+            line-height: 1.65;
+            margin-bottom: 0.9rem;
+        }
+        .svc-arrow-link {
+            font-size: 0.83rem;
+            font-weight: 600;
+            color: var(--c-olive);
+            text-decoration: none;
+            transition: color 0.25s;
+        }
+        .svc-arrow-link:hover { color: var(--c-brown); }
+
+        /* ── DESTINATIONS SECTION ───────────────────────────── */
+        .dest-section {
+            background: var(--c-cream);
+            padding: 5.5rem 0;
+        }
+        .dest-top-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--c-olive);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .dest-section-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--c-brown);
+            margin-bottom: 2.5rem;
+        }
+        .dest-card {
+            border-radius: 1.1rem;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 4px 18px rgba(62,36,40,0.09);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: block;
+        }
+        .dest-card:hover { transform: translateY(-6px); box-shadow: 0 14px 35px rgba(62,36,40,0.15); }
+        .dest-img-wrap { position: relative; overflow: hidden; height: 200px; }
+        .dest-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .dest-card:hover .dest-img-wrap img { transform: scale(1.07); }
+        .dest-body { padding: 1.1rem 1.2rem 1.3rem; }
+        .dest-name {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--c-brown);
+            margin-bottom: 0.3rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .dest-meta {
+            font-size: 0.78rem;
+            color: #9ca3af;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .dest-meta i { color: var(--c-olive); font-size: 0.8rem; }
+
+        /* view all link */
+        .view-all-link {
+            color: var(--c-olive);
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            border-bottom: 2px solid var(--c-olive);
+            padding-bottom: 1px;
+            transition: color 0.25s, border-color 0.25s;
+        }
+        .view-all-link:hover { color: var(--c-brown); border-color: var(--c-brown); }
+
+        /* ── ABOUT / PROFILE SECTION ───────────────────────── */
+        .about-section {
+            background: #fff;
+            padding: 5.5rem 0;
+        }
+        .about-img-wrap { position: relative; }
+        .about-img-bg-shape {
+            position: absolute;
+            inset: -1rem;
+            background: var(--c-olive-light);
+            border-radius: 1.5rem;
+            transform: rotate(2.5deg);
+            transition: transform 0.35s;
+        }
+        .about-img-wrap:hover .about-img-bg-shape { transform: rotate(0.5deg); }
+        .about-img {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 1.5rem;
+            box-shadow: 0 16px 40px rgba(62,36,40,0.14);
+        }
+        .about-verified-badge {
+            position: absolute;
+            bottom: 1.8rem;
+            left: 1.8rem;
+            background: #fff;
+            border-radius: 12px;
+            padding: 0.9rem 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+        }
+        .verified-icon {
+            width: 38px; height: 38px;
+            background: var(--c-olive);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+        .about-cat { color: var(--c-olive); font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 0.5rem; display: block; }
+        .about-title { font-size: 2rem; font-weight: 800; color: var(--c-brown); margin-bottom: 1.2rem; }
+        .about-body { color: #6b7280; line-height: 1.8; font-size: 0.94rem; margin-bottom: 1.2rem; }
+        .feature-list { list-style: none; padding: 0; margin-bottom: 2rem; }
+        .feature-list li { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; color: #374151; font-size: 0.92rem; }
+        .feature-list li .fi-icon { color: var(--c-olive); font-size: 1.2rem; }
+
+        .btn-about-cta {
+            background: var(--c-olive);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 0.85rem 2rem;
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.25s, transform 0.2s;
+            box-shadow: 0 6px 20px rgba(120,133,43,0.3);
+        }
+        .btn-about-cta:hover { background: #5c6620; transform: translateY(-2px); color: #fff; }
+
+        /* ── BLOG SECTION ────────────────────────────────────── */
+        .blog-section {
+            background: var(--c-cream);
+            padding: 5.5rem 0;
+        }
+        .blog-sec-label { color: var(--c-olive); font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 0.5rem; }
+        .blog-sec-title { font-size: 2.2rem; font-weight: 800; color: var(--c-brown); margin-bottom: 2.5rem; }
+
+        .bc { background: #fff; border-radius: 1.1rem; overflow: hidden; box-shadow: 0 3px 14px rgba(62,36,40,0.07); transition: transform 0.3s, box-shadow 0.3s; height: 100%; display: flex; flex-direction: column; }
+        .bc:hover { transform: translateY(-5px); box-shadow: 0 12px 32px rgba(62,36,40,0.13); }
+        .bc-img { width: 100%; height: 195px; object-fit: cover; }
+        .bc-body { padding: 1.3rem; flex-grow: 1; display: flex; flex-direction: column; }
+        .bc-meta { display: flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; color: #9ca3af; margin-bottom: 0.8rem; }
+        .bc-cat {
+            padding: 0.2rem 0.65rem;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 600;
+        }
+        .bc-cat.pariwisata { background: rgba(120,133,43,0.1); color: var(--c-olive); }
+        .bc-cat.ekonomi    { background: rgba(62,36,40,0.08);  color: var(--c-brown); }
+        .bc-title { font-size: 1.02rem; font-weight: 700; color: var(--c-brown); margin-bottom: 0.7rem; line-height: 1.45; flex-grow: 1; }
+        .bc-title a { color: inherit; text-decoration: none; transition: color 0.25s; }
+        .bc:hover .bc-title a { color: var(--c-olive); }
+        .bc-excerpt { font-size: 0.83rem; color: #9ca3af; line-height: 1.65; margin-bottom: 1rem; }
+        .bc-read-link { font-size: 0.83rem; font-weight: 600; color: var(--c-olive); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem; transition: gap 0.25s, color 0.25s; }
+        .bc:hover .bc-read-link { gap: 0.6rem; color: var(--c-brown); }
+
+        /* ── CTA SECTION ─────────────────────────────────────── */
+        .cta-section {
+            background: linear-gradient(135deg, var(--c-olive) 0%, #5c6620 50%, var(--c-brown) 100%);
+            padding: 5rem 1rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-section::before {
+            content: '';
+            position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, rgba(236,228,211,0.5), rgba(236,228,211,0.9), rgba(236,228,211,0.5));
+        }
+        .cta-deco {
+            position: absolute; border-radius: 50%; pointer-events: none;
+            background: rgba(236,228,211,0.06);
+        }
+        .cta-deco-1 { width: 400px; height: 400px; top: -120px; right: -100px; }
+        .cta-deco-2 { width: 300px; height: 300px; bottom: -100px; left: -80px; }
+
+        .cta-heading { font-size: 2.6rem; font-weight: 800; color: #fff; margin-bottom: 1.2rem; position: relative; }
+        .cta-text { font-size: 1rem; color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 2.5rem; line-height: 1.75; position: relative; }
+        .btn-cta-action {
+            background: var(--c-cream);
+            color: var(--c-brown);
+            border: none;
+            border-radius: 50px;
+            padding: 1rem 3rem;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            position: relative;
+        }
+        .btn-cta-action:hover { background: #fff; transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.3); color: var(--c-brown); }
+
+        /* ── FOOTER ────────────────────────────────────────────── */
+        footer { background: var(--c-brown); color: #fff; padding: 3.5rem 0 1.5rem; }
+        footer h5 { font-weight: 700; margin-bottom: 1.3rem; font-size: 0.95rem; }
+        footer ul { list-style: none; padding: 0; }
+        footer ul li { margin-bottom: 0.5rem; }
+        footer a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.88rem; transition: color 0.25s; }
+        footer a:hover { color: #b5c247; }
+        footer .text-muted { color: rgba(255,255,255,0.6) !important; }
+        .social-links a { color: rgba(255,255,255,0.75); font-size: 1.3rem; margin-right: 0.9rem; transition: color 0.25s; }
+        .social-links a:hover { color: #b5c247; }
+        .footer-brand-icon { color: #b5c247; font-size: 1.8rem; }
+
+        /* ── FLOATING BUTTONS ─────────────────────────────────── */
+        .whatsapp-float {
+            position: fixed; bottom: 2rem; right: 2rem;
+            background: #22c55e; width: 58px; height: 58px;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 8px 24px rgba(34,197,94,0.4);
+            z-index: 1000; transition: all 0.3s; text-decoration: none;
+        }
+        .whatsapp-float:hover { background: #16a34a; transform: scale(1.1); }
+        .whatsapp-float i { color: #fff; font-size: 1.8rem; }
+
+        .back-to-top {
+            position: fixed; bottom: 100px; right: 2rem;
+            width: 46px; height: 46px;
+            background: var(--c-olive); color: #fff;
+            border-radius: 50%; display: none; align-items: center;
+            justify-content: center; z-index: 999;
+            transition: all 0.3s; text-decoration: none;
+            box-shadow: 0 4px 14px rgba(120,133,43,0.35);
+        }
+        .back-to-top:hover { background: var(--c-brown); color: #fff; transform: translateY(-3px); }
+        .back-to-top.show { display: flex; }
+
+        /* ── RESPONSIVE ──────────────────────────────────────── */
+        @media (max-width: 991px) {
+            .hero-section { min-height: auto; padding: 6rem 0 3rem; }
+            .hero-heading { font-size: 2.5rem; }
+            .hero-section::after { display: none; }
+            .hero-img-col { margin-top: 3rem; }
+            .hero-badge-card { left: 0; }
+        }
+        @media (max-width: 576px) {
+            .hero-heading { font-size: 2rem; }
+            .hero-stats-strip { gap: 1.2rem; }
+            .cta-heading { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ══════════════════ NAVBAR ══════════════════ -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <span class="material-icons-outlined brand-icon">travel_explore</span>
+                <div class="brand-text">
+                    <span class="brand-title fw-800">JEMBER</span>
+                    <span class="brand-subtitle">BEYOND DREAMS</span>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown d-flex align-items-center">
+                        <a class="nav-link pe-1" href="blog.html">Informasi Jember</a>
+                        <a class="nav-link dropdown-toggle dropdown-toggle-split ps-1" href="#" id="navbarDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="visually-hidden">Toggle Dropdown</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="blog.html?category=ekonomi">Ekonomi</a></li>
+                            <li><a class="dropdown-item" href="blog.html?category=pendidikan">Pendidikan</a></li>
+                            <li><a class="dropdown-item" href="blog.html?category=pariwisata">Pariwisata</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinations.html">Destinasi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Tentang Kami</a>
+                    </li>
+                </ul>
+                <a href="contact.html" class="nav-link nav-cta-pill ms-lg-2">Hubungi Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <section class="hero-section">
+        <div class="container hero-inner">
+            <div class="row align-items-center">
+
+                <!-- LEFT: Text -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="hero-label">Destinasi Terbaik di Jawa Timur</span>
+                    <h1 class="hero-heading">
+                        Jelajahi Jember,<br>
+                        rasakan <span class="accent-word">keajaibannya</span><br>
+                        bersama kami
+                    </h1>
+                    <p class="hero-desc">
+                        Jelajahi profil lengkap Kabupaten Jember yang menyajikan ulasan komprehensif mengenai ekonomi
+                        lokal yang potensial, institusi pendidikan unggulan, serta pesona destinasi wisata alam dan
+                        festival budaya bertaraf internasional.
+                    </p>
+                    <div class="hero-btn-row">
+                        <a href="blog.html" class="btn-hero-main">Mulai Jelajahi</a>
+                        <a href="destinations.html" class="hero-secondary-link">
+                            <span class="play-circle"><i class="fas fa-map-marker-alt"></i></span>
+                            Lihat Destinasi
+                        </a>
+                    </div>
+
+                    <div class="hero-stats-strip">
+                        <div>
+                            <span class="hs-num">30+</span>
+                            <span class="hs-lbl">Destinasi Wisata</span>
+                        </div>
+                        <span class="hs-divider"></span>
+                        <div>
+                            <span class="hs-num">3</span>
+                            <span class="hs-lbl">Kategori Informasi</span>
+                        </div>
+                        <span class="hs-divider"></span>
+                        <div>
+                            <span class="hs-num">100%</span>
+                            <span class="hs-lbl">Konten Terpercaya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Photo -->
+                <div class="col-lg-6 hero-img-col d-none d-lg-flex">
+                    <div class="hero-img-frame">
+                        <img src="images/payangan1.webp" alt="Wisata Pantai Jember" class="hero-photo" loading="eager">
+                        <div class="hero-badge-card">
+                            <div class="badge-dot">
+                                <span class="material-icons-outlined" style="font-size:1.1rem;">place</span>
+                            </div>
+                            <div>
+                                <div style="font-weight:700;font-size:0.82rem;color:#3E2428;">Pantai Payangan</div>
+                                <div style="font-size:0.72rem;color:#9ca3af;">Jember, Jawa Timur</div>
+                            </div>
+                        </div>
+                        <div class="hero-dots"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ SERVICES ══════════════════ -->
+    <section class="services-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="svc-category-label">Kategori</span>
+                <h2 class="svc-section-title">Kami Menawarkan Layanan Terbaik</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="svc-card">
+                        <div class="svc-icon-box olive">
+                            <span class="material-icons-outlined">info</span>
+                        </div>
+                        <h3 class="svc-name">Tentang Jember</h3>
+                        <p class="svc-text">Wilayah dinamis di pesisir Timur Jawa dengan pesona alam indah serta
+                            perkembangan ekonomi yang pesat.</p>
+                        <a href="profile.html" class="svc-arrow-link">Selengkapnya →</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="svc-card">
+                        <div class="svc-icon-box brown">
+                            <span class="material-icons-outlined">map</span>
+                        </div>
+                        <h3 class="svc-name">Potensi Daerah</h3>
+                        <p class="svc-text">Ketahui lebih banyak mengenai Jember dari sisi pendidikan tinggi,
+                            pertumbuhan ekonomi, dan industri kreatif.</p>
+                        <a href="blog.html" class="svc-arrow-link">Lihat Potensi →</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="svc-card">
+                        <div class="svc-icon-box olive">
+                            <span class="material-icons-outlined">public</span>
+                        </div>
+                        <h3 class="svc-name">Portal Berita</h3>
+                        <p class="svc-text">Ikuti perkembangan terbaru mengenai program pemerintah dan kegiatan
+                            masyarakat Kabupaten Jember setiap hari.</p>
+                        <a href="blog.html" class="svc-arrow-link">Baca Berita →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ DESTINATIONS / GALLERY ══════════════════ -->
+    <section class="dest-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+                <div>
+                    <span class="dest-top-label">Galeri Wisata</span>
+                    <h2 class="dest-section-title mb-0">Destinasi Unggulan Jember</h2>
+                </div>
+                <a href="destinations.html" class="view-all-link">Lihat Semua →</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="destinations.html" class="dest-card">
+                        <div class="dest-img-wrap">
+                            <img src="images/papuma.webp" alt="Pantai Tanjung Papuma" loading="lazy">
+                        </div>
+                        <div class="dest-body">
+                            <div class="dest-name">Pantai Tanjung Papuma</div>
+                            <div class="dest-meta">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Wuluhan, Jember
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="destinations.html" class="dest-card">
+                        <div class="dest-img-wrap">
+                            <img src="images/airterjuntancak.webp" alt="Air Terjun Tancak" loading="lazy">
+                        </div>
+                        <div class="dest-body">
+                            <div class="dest-name">Air Terjun Tancak</div>
+                            <div class="dest-meta">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Panti, Jember
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="destinations.html" class="dest-card">
+                        <div class="dest-img-wrap">
+                            <img src="images/KEBUNTEH.webp" alt="Kebun Teh Gambir" loading="lazy">
+                        </div>
+                        <div class="dest-body">
+                            <div class="dest-name">Kebun Teh Gunung Gambir</div>
+                            <div class="dest-meta">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Silo, Jember
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ ABOUT ══════════════════ -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="about-img-wrap">
+                        <div class="about-img-bg-shape"></div>
+                        <img src="images/payangan1.webp" alt="Pantai Payangan" class="about-img" loading="lazy">
+                        <div class="about-verified-badge">
+                            <div class="verified-icon">
+                                <span class="material-icons-outlined" style="font-size:1.1rem;">verified</span>
+                            </div>
+                            <div>
+                                <div style="font-weight:700;font-size:0.82rem;color:#3E2428;">Terpercaya</div>
+                                <div style="font-size:0.72rem;color:#9ca3af;">Informasi Akurat</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="about-cat">Tentang Kami</span>
+                    <h2 class="about-title">Selamat Datang di<br>Jember Beyond Dreams</h2>
+                    <p class="about-body">
+                        Kami adalah portal informasi terpercaya yang mendedikasikan diri untuk mengupas tuntas potensi
+                        Kabupaten Jember. Misi kami adalah menyajikan wawasan yang komprehensif mengenai dinamika dan
+                        kemajuan wilayah ini kepada publik luas.
+                    </p>
+                    <p class="about-body">
+                        Dari geliat sektor ekonomi lokal, perkembangan ekosistem pendidikan yang progresif, hingga
+                        pesona destinasi pariwisata dan budayanya, kami menyusun ragam artikel yang akurat, informatif,
+                        dan berwawasan bagi setiap pembaca kami.
+                    </p>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="material-icons-outlined fi-icon">check_circle</span>
+                            Informasi Lengkap Kabupaten Jember
+                        </li>
+                        <li>
+                            <span class="material-icons-outlined fi-icon">check_circle</span>
+                            Update Kabar Terkini Daerah
+                        </li>
+                        <li>
+                            <span class="material-icons-outlined fi-icon">check_circle</span>
+                            Koneksi ke Kanal Resmi Pemerintah Jember
+                        </li>
+                    </ul>
+                    <a href="profile.html" class="btn-about-cta">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ BLOG ══════════════════ -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+                <div>
+                    <span class="blog-sec-label">Blog Informasi</span>
+                    <h2 class="blog-sec-title mb-0">Berita &amp; Tips Terbaru</h2>
+                </div>
+                <a href="blog.html" class="view-all-link">Semua Artikel →</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="bc">
+                        <img src="images/papuma.webp" alt="Pantai Papuma" class="bc-img" loading="lazy">
+                        <div class="bc-body">
+                            <div class="bc-meta">
+                                <span class="bc-cat pariwisata">Pariwisata</span>
+                                <span>•</span>
+                                <span>14 April 2026</span>
+                            </div>
+                            <h3 class="bc-title">
+                                <a href="blog-detail-1.html">Waktu Terbaik Berkunjung ke Papuma: Panduan Lengkap</a>
+                            </h3>
+                            <p class="bc-excerpt">Ingin menikmati sunrise terbaik di Jember? Simak tips waktu berkunjung agar tidak terjebak keramaian di Pantai Papuma.</p>
+                            <a href="blog-detail-1.html" class="bc-read-link">
+                                Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="bc">
+                        <img src="images/blog-kuliner.webp" alt="Kuliner Jember" class="bc-img" loading="lazy">
+                        <div class="bc-body">
+                            <div class="bc-meta">
+                                <span class="bc-cat pariwisata">Pariwisata</span>
+                                <span>•</span>
+                                <span>10 April 2026</span>
+                            </div>
+                            <h3 class="bc-title">
+                                <a href="blog-detail-2.html">5 Kuliner Khas Jember yang Wajib Dicoba</a>
+                            </h3>
+                            <p class="bc-excerpt">Mulai dari Pecel Gudeg hingga Suwar-suwir. Temukan rekomendasi tempat makan legendaris di pusat kota Jember.</p>
+                            <a href="blog-detail-2.html" class="bc-read-link">
+                                Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="bc">
+                        <img src="images/blog-ekonomi.webp" alt="Ekonomi Jember" class="bc-img" loading="lazy">
+                        <div class="bc-body">
+                            <div class="bc-meta">
+                                <span class="bc-cat ekonomi">Ekonomi</span>
+                                <span>•</span>
+                                <span>5 April 2026</span>
+                            </div>
+                            <h3 class="bc-title">
+                                <a href="blog-detail-3.html">Geliat UMKM Jember Menembus Pasar Internasional</a>
+                            </h3>
+                            <p class="bc-excerpt">Bagaimana produk lokal Jember seperti kopi dan cokelat mulai diminati oleh pasar luar negeri tahun ini.</p>
+                            <a href="blog-detail-3.html" class="bc-read-link">
+                                Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ CTA ══════════════════ -->
+    <section class="cta-section">
+        <div class="cta-deco cta-deco-1"></div>
+        <div class="cta-deco cta-deco-2"></div>
+        <div class="container" style="position:relative;z-index:1;">
+            <h2 class="cta-heading">Siap Mengenal Jember Lebih Dekat?</h2>
+            <p class="cta-text">Jangan lewatkan pembaruan informasi mengenai potensi alam, ekonomi, dan budaya Kabupaten
+                Jember. Hubungi kami untuk kolaborasi atau informasi lebih lanjut mengenai wilayah ini!</p>
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn-cta-action">Hubungi Kami</a>
+        </div>
+    </section>
+
+    <!-- ══════════════════ FOOTER ══════════════════ -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="material-icons-outlined footer-brand-icon">travel_explore</span>
+                        <span class="fw-bold fs-5">JEMBER DREAM</span>
+                    </div>
+                    <p class="text-muted small mb-3">
+                        Mitra terpercaya untuk menjelajahi keindahan, potensi, dan informasi terkini di Kabupaten
+                        Jember, Jawa Timur. Akurat, Informatif, dan Menginspirasi.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/jember" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:info@jemberdream.com"><i class="far fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Tautan Cepat</h5>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="blog.html">Informasi Jember</a></li>
+                        <li><a href="destinations.html">Destinasi</a></li>
+                        <li><a href="profile.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Destinasi Populer</h5>
+                    <ul>
+                        <li><a href="destinations.html">Pantai Papuma</a></li>
+                        <li><a href="destinations.html">Teluk Love</a></li>
+                        <li><a href="destinations.html">Puncak Rembangan</a></li>
+                        <li><a href="destinations.html">Air Terjun Tancak</a></li>
+                        <li><a href="destinations.html">Kebun Teh Gunung Gambir</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Hubungi Kami</h5>
+                    <ul>
+                        <li class="d-flex align-items-start gap-2 mb-2">
+                            <span class="material-icons-outlined" style="color:#b5c247;font-size:1.1rem;margin-top:2px;">location_on</span>
+                            <span class="text-muted small">Jl. Raya Jember - Banyuwangi, Kabupaten Jember, Jawa Timur</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2 mb-2">
+                            <span class="material-icons-outlined" style="color:#b5c247;font-size:1.1rem;">phone</span>
+                            <span class="text-muted small">+62 812 3456 7890</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <span class="material-icons-outlined" style="color:#b5c247;font-size:1.1rem;">email</span>
+                            <span class="text-muted small">info@jemberdream.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top mt-4 pt-4 text-center" style="border-color:rgba(255,255,255,0.1)!important;">
+                <p class="text-muted small mb-0">© 2026 Jember Beyond Dreams. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp float -->
+    <a href="https://wa.me/6281234567890" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to top -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar on scroll
+        function updateNavbar() {
+            const nb = document.querySelector('.navbar');
+            if (window.scrollY > 40) {
+                nb.style.setProperty('background', 'rgba(255,255,255,0.98)', 'important');
+                nb.style.setProperty('box-shadow', '0 2px 16px rgba(0,0,0,0.07)', 'important');
+            } else {
+                nb.style.setProperty('background', 'rgba(255,255,255,1)', 'important');
+                nb.style.setProperty('box-shadow', '0 1px 0 rgba(0,0,0,0.06)', 'important');
+            }
+        }
+        window.addEventListener('scroll', updateNavbar);
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+
+        // Back to top
+        const btt = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            btt.classList.toggle('show', window.scrollY > 300);
+        });
+        btt.addEventListener('click', e => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
